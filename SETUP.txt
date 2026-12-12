@@ -1,0 +1,27 @@
+CUBETIMER SITE: SETUP
+=====================
+
+1. PUT IT ONLINE (free)
+   - Create a GitHub account and a public repository.
+   - Upload EVERYTHING in this folder (index.html, the pll and oll folders, sw.js, manifest.webmanifest, the icons, sitemap.xml, robots.txt, privacy.html) to the repository.
+   - Settings > Pages > choose the main branch. Your site address will be https://YOURNAME.github.io/REPONAME/
+
+2. FILL IN YOUR ADDRESS
+   - Open sitemap.xml and robots.txt and replace every  https://YOUR-SITE-URL  with your real address (no trailing slash).
+   - Open privacy.html and replace the contact paragraph with a real email address.
+   - Optional: add your site to Google Search Console and submit sitemap.xml.
+
+3. TURN ON GOOGLE DRIVE SIGN-IN (optional, free)
+   - Go to console.cloud.google.com and create a project.
+   - APIs and Services > Library > enable "Google Drive API".
+   - OAuth consent screen: External. Add an app name, your email, your privacy page link (https://YOURSITE/privacy.html), and the scopes drive.appdata and userinfo.email. Set Publishing status to "In production" (in Testing mode only listed test users can sign in and sign-ins expire after 7 days).
+   - Credentials > Create credentials > OAuth client ID > Web application. Under "Authorized JavaScript origins" add your site origin, for example https://yourname.github.io (no path, no trailing slash).
+   - Copy the client ID. In index.html find YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com and replace it with your client ID. Upload index.html again.
+   - Sign-in only works on the https:// site, not when you open the file from your computer.
+
+4. UPDATING LATER
+   - When you upload a new index.html, also change the version name near the top of sw.js (for example cubetimer-v2) so visitors get the new version.
+
+5. ADS
+   - AdSense wants real written content. The algorithm pages are short, so add some guides of your own (how to solve, how to get faster) before applying.
+   - Keep ads off the timer itself; the guide and algorithm pages are the better places.
